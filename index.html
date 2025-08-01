@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+
+        <nav class="bg-opacity-75">
+            <div class="nav-left">
+                <h1 style="
+  font-family: 'Georgia', serif;
+  font-size: 36px;
+  color: #ffffff;
+">
+                    MebleHaus
+                </h1>
+            </div>
+            <div class="nav-right">
+                <ul>
+                    <li>
+                        <a href="#" id="star">
+                            начала
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            варианты
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <button class="btn-outline">Подробнее</button>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </nav>
+
+
+        <div class="carousel">
+            <button class="carousel-button prev">&#8249;</button>
+            <div class="carousel-track" id="track">
+                <div class="slide">
+                    <div class="bus">
+                        <div id="typewriter"></div>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="slide">Second slide</div>
+                <div class="slide">Third slide</div>
+            </div>
+            <button class="carousel-button next">&#8250;</button>
+        </div>
+
+    </header>
+    <section>
+        <div class="bun">
+            <h1 class="h1">лутчые варианты           <div class="cart-icon" onclick="toggleCart()">
+                🛒 <span id="cart-count">0</span>
+              </div>   
+            </h1>
+            <aside id="cart-box" class="cart-box hidden">
+                <h2>🛒 Корзина</h2>
+                <ul id="cart"></ul>
+                <p><strong>Итого:</strong> <span id="total">0</span> $</p>
+                <button onclick="checkout()">✅ Оформить</button>
+                <button onclick="clearCart()">🧹 Очистить</button>
+              </aside>
+        </div>
+
+        <div class="card-box">
+            <div class="card">
+                <div class="card-img">
+                    <img src="./6-scaled.jpg" alt="">
+                </div>
+                <div class="card-content">
+
+                    <button onclick="addToCart('Кресло', 200)">Добавить</button>
+
+
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img src="./101.jpg" alt="">
+                </div>
+                <div class="card-content">
+                    <h1></h1>
+                    <button onclick="addToCart('Диван', 500)">Добавить</button>
+
+
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img src="./ibero_detalle_mecanismos.webp" alt="">
+                </div>
+                <div class="card-content">
+                    <button onclick="addToCart('Стол', 150)">Добавить</button>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="made_in_china">
+
+
+        <h1></h1>
+        <div class="ma">
+            <div class="ma-card">
+                <div class="ma-icons">
+                    <img src="./1380641-removebg-preview.png" alt="">
+                </div>
+                <div class="ma-name">
+                    много вариантов
+                </div>
+            </div>
+        </div>
+        <div class="ma">
+            <div class="ma-card">
+                <div class="ma-icons">
+                    <img src="./605964-removebg-preview.png" alt="">
+                </div>
+                <div class="ma-name">
+                    быстрая дастаыка
+                </div>
+            </div>
+        </div>
+        <div class="ma">
+            <div class="ma-card">
+                <div class="ma-icons">
+                    <img src="./842482-removebg-preview.png" alt="">
+                </div>
+                <div class="ma-name">
+                    made in china
+                </div>
+            </div>
+        </div>
+
+
+        
+    </div>
+    <script src="js.js">
+        
+    </script>
+
+
+</body>
+
+</html>
